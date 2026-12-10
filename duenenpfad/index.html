@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+  <meta name="theme-color" content="#2b1a12" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Dünenpfad" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" href="./icons/icon-180.png" />
+  <link rel="icon" href="./icons/icon-192.png" />
+  <title>Dünenpfad</title>
+  <script type="module" crossorigin src="./assets/index-DQU7hbPw.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CQ0ghLa3.css">
+</head>
+<body>
+  <div id="app">
+    <header id="top">
+      <button id="avatar" aria-label="Held"><img src="./gfx/k/f-Sultan.png" alt=""><span id="lvl">1</span></button>
+      <div id="who">
+        <div class="pow"><img src="./gfx/k/i-waffe1.png" alt=""><b id="pow">0</b></div>
+        <div class="xpbar"><i id="xp"></i></div>
+      </div>
+      <div class="chip" id="cGold"><img src="./gfx/k/u-gold.png" alt=""><b id="gold">0</b></div>
+      <div class="chip" id="cGems"><img src="./gfx/k/r-gem.png" alt=""><b id="gems">0</b></div>
+      <button class="chip icon" id="opts" aria-label="Einstellungen">⚙</button>
+    </header>
+
+    <section id="stage">
+      <canvas id="scene"></canvas>
+      <div id="stageBar"><b id="stageName"></b><div id="waves"></div></div>
+      <div id="bossBar" hidden><img id="bossFace" alt=""><div><b id="bossName"></b><div class="bar red"><i id="bossHp"></i></div></div><span id="bossT"></span></div>
+      <button id="bossBtn" hidden>⚔ Boss</button>
+      <div id="tapHint">Tippen = Peitschenhieb</div>
+      <div id="toasts"></div>
+    </section>
+
+    <div id="skillbar">
+      <button class="skill" data-skill="0"><img src="./gfx/k/i-waffe2.png" alt=""><i></i><span>Lv 2</span></button>
+      <button class="skill" data-skill="1"><img src="./gfx/k/u-scroll.png" alt=""><i></i><span>Lv 5</span></button>
+      <button class="skill" data-skill="2"><img src="./gfx/k/u-moneybag.png" alt=""><i></i><span>Lv 9</span></button>
+      <button id="auto" class="skill auto">AUTO<span>Lv 7</span></button>
+    </div>
+
+    <div id="side">
+      <main id="main"></main>
+      <div id="actionrow">
+        <button id="quest"></button>
+        <button id="bag"><img src="./gfx/k/u-bag.png" alt=""><b>Öffnen</b><span id="bagN">0/12</span></button>
+        <button id="salvage" class="toggle"></button>
+      </div>
+    </div>
+
+    <nav id="nav">
+      <button data-tab="held" class="on"><img src="./gfx/k/f-Sultan.png" alt=""><span>Held</span><i class="dot"></i></button>
+      <button data-tab="basis"><img src="./gfx/k/u-axe.png" alt=""><span>Basis</span><i class="dot"></i></button>
+      <button data-tab="schmiede"><img src="./gfx/k/u-anvil.png" alt=""><span>Schmiede</span><i class="dot"></i></button>
+      <button data-tab="talente"><img src="./gfx/k/u-book.png" alt=""><span>Talente</span><i class="dot"></i></button>
+      <button data-tab="reise"><img src="./gfx/k/u-cup.png" alt=""><span>Reise</span><i class="dot"></i></button>
+    </nav>
+
+    <div id="modal" hidden><div class="panel" id="modalBox"></div></div>
+    <div id="loading">Dünenpfad<small>lädt …</small></div>
+  </div>
+</body>
+</html>
